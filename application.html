@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Abroad Universal - Application</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Study Abroad Universal</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="programs.html">Programs & Information</a> |
+        <a href="application.html" class="current-page">Application</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+    <h2>Application</h2>
+
+    <p>Start your study-abroad application and take the next step toward your global experience.</p>
+
+    <form class="application-form">
+    <div class="application-fields">    
+
+        <div class="application-field">
+            <label for="fullname">Full name:</label>
+            <input class="form-field rounded" type="text" id="fullname" name="fullname" required>
+        </div>
+
+        <div class="application-field">
+            <label for="email">Email address:</label>
+            <input class="form-field rounded" type="email" id="email" name="email" required>
+        </div>
+
+        <div class="application-field">
+        <label for="program">Program of Interest:</label>
+        <select class="form-field rounded" id="program" name="program">
+            <option value="">Select program</option>
+            <option value="architecture">Architecture</option>
+            <option value="business">Business</option>
+            <option value="arts">Arts and Humanities</option>
+            <option value="engineering">Engineering</option>
+            <option value="other">Other</option>
+        </select>
+        </div>
+
+        <div class="application-field">
+        <label for="semester">Preferred semester:</label>
+        <select class="form-field rounded" id="semester" name="semester">
+            <option value="">Select semester</option>
+            <option value="fall">Fall</option>
+            <option value="spring">Spring</option>
+            <option value="summer">Summer</option>
+        </select>
+        </div>   
+
+        <div class="application-message">
+            <label for="information">Additional information (optional):</label>
+            <textarea class="form-field rounded" id="information" name="information" rows="5" cols="60" placeholder="Tell us why you are interested in studying abroad..."></textarea>
+        </div>
+    </div>
+
+    <button class="submit-button" type="submit">SUBMIT</button>
+
+    </form>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

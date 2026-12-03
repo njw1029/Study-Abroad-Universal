@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Study Abroad Universal - Contact</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Study Abroad Universal</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="programs.html">Programs & Information</a> |
+        <a href="application.html">Application</a> |
+        <a href="contact.html" class="current-page">Contact</a>
+    </nav>
+
+    <main>
+
+        <section class="contact-layout">
+
+            <div class="contact-information">
+
+                <h2>Contact form</h2>
+
+                <p>
+                    Have questions about studying abroad?
+                </p>
+
+                <p>
+                    Fill out the contact form and send us your questions.
+                    We are here to help you find your next adventure!
+                </p>
+
+                <p>How can we help?</p>
+
+                <ul>
+                    <li>General questions</li>
+                    <li>Information about available programs</li>
+                    <li>Questions about specific requirements</li>
+                </ul>
+
+            </div>
+
+            <form class="contact-form">
+
+                <label for="visitor-name">Name</label>
+                <input
+                    class="form-field rounded"
+                    type="text"
+                    id="visitor-name"
+                    name="visitor-name"
+                >
+
+                <label for="visitor-email">Email address</label>
+                <input
+                    class="form-field rounded"
+                    type="email"
+                    id="visitor-email"
+                    name="visitor-email"
+                >
+
+                <label for="visitor-message">Leave a message</label>
+                <textarea
+                    class="form-field rounded"
+                    id="visitor-message"
+                    name="visitor-message"
+                    rows="4"
+                ></textarea>
+
+                <fieldset class="visitor-options">
+
+                    <legend>I am a...</legend>
+
+                    <label class="role-option rounded">
+                        <input
+                            type="radio"
+                            name="visitor-role"
+                            value="student"
+                        >
+                        Student
+                    </label>
+
+                    <label class="role-option rounded">
+                        <input
+                            type="radio"
+                            name="visitor-role"
+                            value="parent-guardian"
+                        >
+                        Parent/Guardian
+                    </label>
+
+                </fieldset>
+
+                <button class="submit-button" type="button">
+                    Submit
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p> 2026 Study Abroad Universal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
